@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechStore - Electronics, Clothing & Stationery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">TechStore</div>
+          <div class="search-container">
+            <input
+              type="text"
+              class="search-box"
+              placeholder="Search products..."
+              id="searchInput"
+            />
+          </div>
+          <div class="cart-icon" id="cartIcon">
+            🛒
+            <span class="cart-count" id="cartCount">0</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="controls">
+        <div class="filter-container">
+          <button class="filter-btn active" data-category="all">
+            All Products
+          </button>
+          <button class="filter-btn" data-category="Electronics">
+            Electronics
+          </button>
+          <button class="filter-btn" data-category="Clothing">Clothing</button>
+          <button class="filter-btn" data-category="Stationery">
+            Stationery
+          </button>
+        </div>
+        <div class="sort-container">
+          <button class="sort-btn" id="sortBtn">
+            Sort by: <span id="sortValue">Default</span>
+          </button>
+          <div class="sort-dropdown" id="sortDropdown">
+            <div class="sort-option" data-sort="default">Default</div>
+            <div class="sort-option" data-sort="price-asc">
+              Price: Low to High
+            </div>
+            <div class="sort-option" data-sort="price-desc">
+              Price: High to Low
+            </div>
+            <div class="sort-option" data-sort="rating">Highest Rating</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Products will be dynamically inserted here -->
+      </div>
+    </div>
+
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button class="cart-close" id="cartClose">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="empty-cart">Your cart is empty</div>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total:</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <button class="checkout-btn">Checkout</button>
+      </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <div class="notification" id="notification"></div>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2023 TechStore. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
